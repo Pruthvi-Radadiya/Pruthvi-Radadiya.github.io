@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pruthvi Radadiya — Perception & Robotics Engineer</title>
+  <meta name="description" content="Pruthvi Radadiya — perception, robotics and ML engineer. Multi-sensor pipelines, calibration, synthetic data, ROS 2 multi-robot systems." />
+  <meta property="og:title" content="Pruthvi Radadiya — Perception & Robotics Engineer" />
+  <meta property="og:description" content="I turn messy real-world sensor data into something a model can actually trust." />
+  <meta property="og:image" content="assets/img/swarm-lineup.webp" />
+  <meta name="theme-color" content="#0a0b0d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a0b0d'/><circle cx='16' cy='16' r='4' fill='%23c8f560'/><circle cx='16' cy='16' r='10' fill='none' stroke='%23c8f560' stroke-opacity='.45' stroke-width='1.5'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Home">
+      <span class="dot"></span><span>pruthvi<span class="muted">.radadiya</span></span>
+    </a>
+    <nav class="nav__links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact" class="nav__cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <canvas id="lidar" aria-hidden="true"></canvas>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <div class="hud hud--tl mono" aria-hidden="true">
+      <div><span class="rec"></span> LIVE · SENSOR_TOP</div>
+      <div class="muted">frame <span id="hud-frame">000000</span> · 32 beams · 10 Hz</div>
+    </div>
+    <div class="hud hud--tr mono" aria-hidden="true">
+      <div>48.891°N 8.703°E</div>
+      <div class="muted">Pforzheim, DE</div>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow mono reveal">Perception · Robotics · ML Engineering</p>
+      <h1 class="hero__title reveal">
+        Pruthvi Radadiya
+      </h1>
+      <p class="hero__lede reveal">
+        I turn messy real-world sensor data into something a model can
+        <em class="serif">actually trust</em> — camera, LiDAR, radar and IMU pipelines,
+        synthetic worlds, and robots that work together.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#work" class="btn btn--primary">See selected work <span aria-hidden="true">↓</span></a>
+        <a href="https://github.com/Pruthvi-Radadiya" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/pruthvi-radadiya" class="btn btn--ghost" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hud hud--bl mono" aria-hidden="true">
+      <span class="legend"><i style="--c:#c8f560"></i>car</span>
+      <span class="legend"><i style="--c:#ff8a5b"></i>pedestrian</span>
+      <span class="legend"><i style="--c:#5bc8ff"></i>ground</span>
+    </div>
+    <a href="#about" class="hud hud--br mono scroll-cue">scroll <span>↓</span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__num mono">01</span>
+        <h2 class="section__title">About</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p class="big">
+            Software &amp; ML engineer with a production background in
+            <strong>autonomous driving perception</strong> — sensor fusion, point clouds and calibration
+            at <strong>understand.ai</strong>.
+          </p>
+          <p>
+            These days I'm building across the full autonomy loop: multi-robot search &amp; rescue in ROS 2,
+            synthetic perception data from real geospatial scenes, 3D reconstruction with Gaussian Splatting,
+            and data pipelines for robot learning. Mechanical engineer by training, M.Sc. Mechatronics — comfortable
+            on both sides of the hardware/software line.
+          </p>
+        </div>
+
+        <ul class="facts reveal">
+          <li><span class="mono muted">Now</span><span>Open to Robotics / Perception / ML roles</span></li>
+          <li><span class="mono muted">Previously</span><span>understand.ai — multi-sensor perception pipelines</span></li>
+          <li><span class="mono muted">Education</span><span>M.Sc. Mechatronics, Universität Siegen</span></li>
+          <li><span class="mono muted">Based</span><span>Pforzheim, Germany</span></li>
+          <li><span class="mono muted">On the side</span><span>A Tron-inspired game in Unity &amp; Blender</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section work" id="work">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__num mono">02</span>
+        <h2 class="section__title">Selected work</h2>
+        <p class="section__sub">Independent projects, each built end to end and documented honestly — including what broke.</p>
+      </div>
+
+      <!-- Project 1: Swarm Search -->
+      <article class="project reveal" id="p-swarm">
+        <div class="project__media">
+          <div class="frame">
+            <div class="frame__bar mono"><span></span><span></span><span></span> gazebo + rviz · mission recording</div>
+            <video class="auto-video" src="assets/video/swarm-demo.mp4" poster="assets/img/swarm-demo-poster.webp" muted loop playsinline preload="none" aria-label="Swarm mission recording: the drone spots an enemy target, the security rover confirms it, then the medic rover clears the medical target"></video>
+          </div>
+          <div class="thumbs">
+            <img src="assets/img/swarm-lineup.webp" alt="A PX4 scout drone hovering above three colored ground rovers" loading="lazy" />
+            <img src="assets/img/swarm-drone-det.webp" alt="Drone camera with a detection box around a red target" loading="lazy" />
+            <img src="assets/img/swarm-map.webp" alt="Complete shared map with three cleared targets" loading="lazy" />
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="project__kicker mono">ROS 2 Humble · PX4 · Nav2 · Gazebo</p>
+          <h3 class="project__title">Swarm Search</h3>
+          <p class="project__tag serif">Heterogeneous air–ground search &amp; rescue swarm</p>
+          <p>
+            One autonomous PX4 drone and three ground rovers map an unknown house, find coloured targets and
+            confirm each with the rover of the matching role. The drone flies a room-by-room tour under offboard
+            control and projects camera detections from pixels to world coordinates; the rovers each run SLAM + Nav2,
+            share a merged map and split up unexplored frontiers.
+          </p>
+          <ul class="bullets">
+            <li>Offboard FSM over Micro XRCE-DDS with ENU↔NED conversion and a software geofence</li>
+            <li>Pixel ray → attitude quaternion → floor-plane intersection, with tilt, edge and two-hit gates</li>
+            <li>Central coordinator preempts exploration to dispatch the right rover; target turns green on confirm</li>
+          </ul>
+          <div class="stats">
+            <div><b>4</b><span>robots</span></div>
+            <div><b>3×</b><span>SLAM + Nav2</span></div>
+            <div><b>10</b><span>waypoint aerial tour</span></div>
+          </div>
+          <div class="links">
+            <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/swarm-search" target="_blank" rel="noopener">View repository <span>→</span></a>
+            <a class="link-arrow" href="https://lnkd.in/p/exMaFqmE" target="_blank" rel="noopener">Watch full demo <span>↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: Geospatial -->
+      <article class="project project--flip reveal" id="p-geo">
+        <div class="project__media">
+          <div class="frame">
+            <div class="frame__bar mono"><span></span><span></span><span></span> unity perception · solo export · 1920×1080</div>
+            <div class="modal-viewer" id="modal-viewer">
+              <video class="mv-img is-active auto-video" data-mode="drive" src="assets/video/geo-drive.mp4" poster="assets/img/geo-drive-poster.webp" muted loop playsinline preload="none" aria-label="Ego vehicle driving through photogrammetric Karlsruhe in Unity"></video>
+              <img class="mv-img" data-mode="scene" src="assets/img/geo-scene-crop.webp" alt="Photogrammetric 3D tiles of Karlsruhe streamed in Unity" loading="lazy" />
+              <img class="mv-img" data-mode="rgb" src="assets/img/geo-rgb.webp" alt="RGB ego-camera frame" loading="lazy" />
+              <img class="mv-img" data-mode="bbox" src="assets/img/geo-bbox.webp" alt="3D bounding boxes projected on the ego-camera frame" loading="lazy" />
+              <img class="mv-img" data-mode="seg" src="assets/img/geo-seg.webp" alt="Semantic segmentation mask" loading="lazy" />
+              <img class="mv-img" data-mode="depth" src="assets/img/geo-depth.webp" alt="Depth map in metres" loading="lazy" />
+              <img class="mv-img" data-mode="proc" src="assets/img/geo-proc.webp" alt="Procedurally generated terrain, buildings and roads from OSM data" loading="lazy" />
+            </div>
+          </div>
+          <div class="segmented mono" role="tablist" aria-label="Sensor output">
+            <button class="is-active" data-mode="drive">▶ Drive</button>
+            <button data-mode="scene">Scene</button>
+            <button data-mode="rgb">RGB</button>
+            <button data-mode="bbox">3D BBox</button>
+            <button data-mode="seg">Segmentation</button>
+            <button data-mode="depth">Depth</button>
+            <button data-mode="proc">Procedural</button>
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="project__kicker mono">Unity 6 · HDRP · Cesium · C# · OSM</p>
+          <h3 class="project__title">Geospatial Synthetic Data</h3>
+          <p class="project__tag serif">Real-world map data → simulation-ready scenes → ground truth</p>
+          <p>
+            Two pipelines that turn geospatial data into drivable 3D worlds with an ego-vehicle sensor rig.
+            A <strong>Cesium branch</strong> streams photorealistic 3D Tiles of Karlsruhe and fuses OSM roads onto
+            the terrain via height raycasting; a <strong>procedural branch</strong> builds Paris from elevation grids,
+            Street View and Overpass data at runtime.
+          </p>
+          <ul class="bullets">
+            <li>Tile streaming every 50 m — fetch → transform → rebuild, decoupled with C# events</li>
+            <li>WGS-84 anchoring, Haversine conversion, ellipsoid raycasts</li>
+            <li>Per-frame RGB, EXR depth, segmentation, 3D boxes and camera pose via Unity Perception</li>
+          </ul>
+          <p class="hint mono">◐ try the sensor tabs under the image</p>
+          <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/Geospatial-Synthetic-Data-Generation" target="_blank" rel="noopener">View repository <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Project 3: exo -->
+      <article class="project reveal" id="p-exo">
+        <div class="project__media">
+          <div class="frame frame--light">
+            <div class="frame__bar mono"><span></span><span></span><span></span> rec_007 · clock sync &amp; drift fit</div>
+            <img src="assets/img/exo-sync.webp" alt="Cross-correlation, drift fit and signal alignment plots" loading="lazy" class="contain" />
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="project__kicker mono">Python · MCAP · Airflow · Spark · Parquet</p>
+          <h3 class="project__title">exo-pipeline-lite</h3>
+          <p class="project__tag serif">Multi-sensor data engineering for robot learning</p>
+          <p>
+            A local pipeline that turns raw, faulty recordings from a simulated cable-driven exoskeleton into a
+            clean, anonymized, versioned dataset: sync &amp; calibrate, quality checks, lift segmentation,
+            consent-gated pseudonymization, and a reproducible export — orchestrated by Airflow.
+          </p>
+          <div class="metrics">
+            <div class="metric"><b>0.53<small>ms</small></b><span>worst clock error after sync <em>(from 10–45 ms)</em></span></div>
+            <div class="metric"><b>308<small>/308</small></b><span>lifts segmented, 0 false alarms</span></div>
+            <div class="metric"><b>92<small>/93</small></b><span>injected spikes caught; 81/81 dropouts</span></div>
+            <div class="metric"><b>58</b><span>tests passing in CI</span></div>
+          </div>
+          <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/exo-pipeline-lite" target="_blank" rel="noopener">View repository <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Project 4: Gaussian splatting -->
+      <article class="project project--flip reveal" id="p-gs">
+        <div class="project__media">
+          <div class="frame">
+            <div class="frame__bar mono"><span></span><span></span><span></span> blender · sugarfine_3Dgs7000</div>
+            <div class="pair">
+              <figure><img src="assets/img/gs-car-crop.webp" alt="Textured SuGaR mesh of a toy car" loading="lazy" /><figcaption class="mono">textured</figcaption></figure>
+              <figure><img src="assets/img/gs-mesh-crop.webp" alt="Wireframe topology of the same mesh" loading="lazy" /><figcaption class="mono">topology</figcaption></figure>
+            </div>
+          </div>
+          <div class="pipeline mono" aria-label="Pipeline">
+            <span>phone video</span><i>→</i><span>COLMAP</span><i>→</i><span>3DGS</span><i>→</i><span>SuGaR</span><i>→</i><span>mesh</span>
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="project__kicker mono">COLMAP · nerfstudio · 3DGS · SuGaR · Blender</p>
+          <h3 class="project__title">Gaussian Splatting → Mesh</h3>
+          <p class="project__tag serif">From handheld video to simulation-ready triangles</p>
+          <p>
+            Gaussian Splatting end to end on my own captures, on a 6 GB laptop GPU under WSL2. Pipeline one renders
+            novel-view flythroughs with splatfacto; pipeline two retrains vanilla Inria 3DGS and runs SuGaR to pull
+            the Gaussians onto a surface and extract a textured mesh — because Unity and physics want triangles, not blobs.
+          </p>
+          <ul class="bullets">
+            <li>One-command script: video → frames → COLMAP → splat → render</li>
+            <li>Debugged checkpoint-format and camera-model mismatches between toolchains</li>
+          </ul>
+          <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/gaussian-splatting-pipeline" target="_blank" rel="noopener">View repository <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Project 5: Warehouse -->
+      <article class="project reveal" id="p-wh">
+        <div class="project__media">
+          <div class="frame">
+            <div class="frame__bar mono"><span></span><span></span><span></span> localhost:8082 · operator HMI</div>
+            <div class="hmi mono" id="hmi">
+              <div class="hmi__col">
+                <p class="hmi__label">Pick request</p>
+                <pre class="hmi__code">{ "pickId": <b id="hmi-id">123</b>, "quantity": 4 }</pre>
+                <p class="hmi__label">Pick response</p>
+                <pre class="hmi__code" id="hmi-resp">{ "status": "processing" }</pre>
+              </div>
+              <div class="hmi__col">
+                <div class="hmi__row"><span>Door</span><b class="ok" id="hmi-door">CLOSED</b></div>
+                <div class="hmi__row"><span>E-stop</span><b class="ok">RELEASED</b></div>
+                <div class="hmi__row"><span>Barcode</span><b id="hmi-bc">48213</b></div>
+                <div class="hmi__row"><span>Stack light</span>
+                  <span class="stack"><i class="r"></i><i class="y"></i><i class="g on" id="hmi-g"></i></span>
+                </div>
+                <p class="hmi__label">History</p>
+                <ul class="hmi__hist" id="hmi-hist"></ul>
+              </div>
+            </div>
+          </div>
+          <div class="arch mono" aria-label="Architecture">
+            <div class="arch__node">WMS<small>:8081</small></div>
+            <div class="arch__edge"><span>POST /pick →</span><span>← /confirmPick</span></div>
+            <div class="arch__node arch__node--accent">Robot<small>:8080</small></div>
+            <div class="arch__edge"><span>rclpy</span></div>
+            <div class="arch__node">Scanner · Door · E-stop<small>ROS 2 nodes</small></div>
+          </div>
+        </div>
+        <div class="project__body">
+          <p class="project__kicker mono">ROS 2 · rclpy · HTTP · Docker</p>
+          <h3 class="project__title">Warehouse Pick Cell</h3>
+          <p class="project__tag serif">The software around the robot</p>
+          <p>
+            A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals —
+            barcode scanner, door interlock, emergency stop, stack light — run as ROS 2 nodes. A browser HMI gives
+            operators a live view of picks, safety state and history. Ships as a single Docker setup.
+          </p>
+          <ul class="bullets">
+            <li>Asynchronous pick handling — WMS never blocks on the robot cycle</li>
+            <li>Safety interlocks checked over ROS before every confirmation</li>
+          </ul>
+          <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/warehouse-pick-cell" target="_blank" rel="noopener">View repository <span>→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- MORE -->
+  <section class="section more" id="more">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__num mono">03</span>
+        <h2 class="section__title">More projects</h2>
+      </div>
+      <div class="cards">
+        <a class="card reveal" href="https://github.com/Pruthvi-Radadiya/REMOVE-WATERMARKS-FROM-IMAGES-WITH-GANS" target="_blank" rel="noopener">
+          <div class="card__img"><img src="assets/img/wm-result.webp" alt="Pix2Pix GAN architecture for watermark removal" loading="lazy" /></div>
+          <div class="card__meta mono"><span>Python · PyTorch</span><span class="star">★ 9</span></div>
+          <h4>Watermark Removal with GANs</h4>
+          <p>Pix2Pix (U-Net + PatchGAN) that removes visible watermarks of random position, size and opacity — no mask needed.</p>
+        </a>
+        <a class="card reveal" href="https://github.com/Pruthvi-Radadiya/odoo-lru-maintenance" target="_blank" rel="noopener">
+          <div class="card__img card__img--light"><img src="assets/img/odoo-form.webp" alt="Odoo component form for an aircraft engine" loading="lazy" /></div>
+          <div class="card__meta mono"><span>Odoo 17 · PostgreSQL · Docker</span></div>
+          <h4>LRU Maintenance Tracking</h4>
+          <p>Tracks aircraft component life as parts move between helicopters, with next-due forecasting and protected regulatory records.</p>
+        </a>
+        <a class="card reveal" href="https://github.com/Pruthvi-Radadiya/Deep-Fake-Detection" target="_blank" rel="noopener">
+          <div class="card__img card__img--pattern" aria-hidden="true"><span class="mono">real / fake</span></div>
+          <div class="card__meta mono"><span>Python · CNN</span></div>
+          <h4>Deep-Fake Detection</h4>
+          <p>CNN classifier separating real images from SNGAN-generated fakes across bicubic, bilinear and pixel-shuffle upsampling.</p>
+        </a>
+      </div>
+
+      <div class="academic reveal">
+        <p class="mono muted">Also — academic &amp; ML work</p>
+        <ul>
+          <li><b>Master thesis</b>LSTM sequence modelling of preceding-vehicle state and ego acceleration from real driving recordings.</li>
+          <li><b>Steering angle prediction</b>CNN regression from simulator images to a control signal (Keras).</li>
+          <li><b>Traffic sign classification</b>TensorFlow CNN with augmentation and overfitting control on GTSRB-style data.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__num mono">04</span>
+        <h2 class="section__title">Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-item__side">
+            <p class="mono muted">Industry</p>
+            <h3>understand.ai</h3>
+            <p class="muted">Autonomous-driving data · Germany</p>
+          </div>
+          <div class="tl-item__body">
+            <p class="tl-role">Perception &amp; sensor data — production AD datasets</p>
+            <ul class="bullets">
+              <li>Built and maintained <strong>multi-sensor perception pipelines</strong> — camera, LiDAR, radar, GNSS/IMU — for autonomous-driving datasets in production.</li>
+              <li>Developed <strong>calibration tooling</strong>: 3D–2D and 3D–3D alignment, homography, distortion correction and temporal synchronization.</li>
+              <li>Implemented <strong>automated data validators</strong> for annotations, sensor orientation, timestamps and geometric consistency.</li>
+              <li>Processed <strong>point clouds</strong>: filtering, ground-plane estimation, intensity visualization and ML-ready export.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-item__side">
+            <p class="mono muted">Education</p>
+            <h3>Universität Siegen</h3>
+            <p class="muted">M.Sc. Mechatronics</p>
+          </div>
+          <div class="tl-item__body">
+            <p class="tl-role">Thesis: vehicle state prediction with LSTMs</p>
+            <p class="muted">Before that: B.E. Mechanical Engineering, India — the reason I'm comfortable on both sides of the hardware/software line.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLKIT -->
+  <section class="section toolkit" id="toolkit">
+    <div class="container">
+      <div class="section__head">
+        <span class="section__num mono">05</span>
+        <h2 class="section__title">Toolkit</h2>
+      </div>
+      <div class="skills">
+        <div class="skill reveal">
+          <h4 class="mono">Languages</h4>
+          <ul><li>Python</li><li>C++</li><li>C#</li><li>SQL</li><li>Bash</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h4 class="mono">Perception &amp; ML</h4>
+          <ul><li>PyTorch</li><li>TensorFlow</li><li>OpenCV</li><li>Point clouds</li><li>Calibration</li><li>3D–2D projection</li><li>Sensor fusion</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h4 class="mono">Robotics</h4>
+          <ul><li>ROS 2</li><li>Nav2</li><li>SLAM Toolbox</li><li>PX4</li><li>Gazebo</li><li>MCAP</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h4 class="mono">3D &amp; Simulation</h4>
+          <ul><li>Unity / HDRP</li><li>Unity Perception</li><li>Cesium</li><li>Blender</li><li>COLMAP</li><li>Gaussian Splatting</li></ul>
+        </div>
+        <div class="skill reveal">
+          <h4 class="mono">Data &amp; Infra</h4>
+          <ul><li>Docker</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>Airflow</li><li>Spark</li><li>PostgreSQL</li><li>MongoDB</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="mono muted reveal">06 — Contact</p>
+      <h2 class="contact__title reveal">Let's build something<br />that <em class="serif">sees clearly.</em></h2>
+      <div class="contact__links reveal">
+        <a class="contact__mail" href="mailto:pruthviradadiya97@gmail.com">pruthviradadiya97@gmail.com <span>↗</span></a>
+        <div class="contact__socials">
+          <a href="https://www.linkedin.com/in/pruthvi-radadiya" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://github.com/Pruthvi-Radadiya" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+    <footer class="footer mono">
+      <span>© <span id="year"></span> Pruthvi Radadiya</span>
+      <span class="muted">Hand-built · no frameworks · point cloud rendered live</span>
+    </footer>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
