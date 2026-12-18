@@ -233,14 +233,18 @@
       <article class="project project--flip reveal" id="p-gs">
         <div class="project__media">
           <div class="frame">
-            <div class="frame__bar mono"><span></span><span></span><span></span> blender · sugarfine_3Dgs7000</div>
+            <div class="frame__bar mono"><span></span><span></span><span></span> nerfstudio splatfacto · novel-view flythrough</div>
+            <video class="auto-video" src="assets/video/gs-flythrough.mp4" poster="assets/img/gs-flythrough-poster.webp" muted loop playsinline preload="none" aria-label="Novel-view flythrough of a Gaussian Splatting reconstruction of a Groot figure, trained from about two minutes of phone video"></video>
+          </div>
+          <div class="frame frame--sub">
+            <div class="frame__bar mono"><span></span><span></span><span></span> blender · sugarfine_3Dgs7000 · splat → mesh</div>
             <div class="pair">
               <figure><img src="assets/img/gs-car-crop.webp" alt="Textured SuGaR mesh of a toy car" loading="lazy" /><figcaption class="mono">textured</figcaption></figure>
               <figure><img src="assets/img/gs-mesh-crop.webp" alt="Wireframe topology of the same mesh" loading="lazy" /><figcaption class="mono">topology</figcaption></figure>
             </div>
           </div>
           <div class="pipeline mono" aria-label="Pipeline">
-            <span>phone video</span><i>→</i><span>COLMAP</span><i>→</i><span>3DGS</span><i>→</i><span>SuGaR</span><i>→</i><span>mesh</span>
+            <span>phone video</span><i>→</i><span>COLMAP</span><i>→</i><span>splat</span><i>→</i><span>SuGaR</span><i>→</i><span>mesh</span>
           </div>
         </div>
         <div class="project__body">
