@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Pruthvi Radadiya — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --ink: #121417; --text: #2b2f36; --muted: #6b717b; --line: #e3e4e6;
+    --accent: #4d7c0f; --accent-bg: #eef7d9; --dark: #0a0b0d; --lime: #c8f560;
+    --sans: "Inter Tight", "Segoe UI", sans-serif; --serif: "Instrument Serif", Georgia, serif; --mono: "JetBrains Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body { font-family: var(--sans); color: var(--text); font-size: 9.3pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; width: 100%; object-fit: cover; border-radius: 6px; }
+
+  .page { width: 210mm; height: 297mm; padding: 13mm 14mm 11mm; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; }
+  .page:last-child { page-break-after: auto; }
+  .page > * { flex-shrink: 0; }
+
+  .mono { font-family: var(--mono); font-size: 7.2pt; letter-spacing: 0.02em; }
+  .muted { color: var(--muted); }
+  .serif { font-family: var(--serif); font-style: italic; font-weight: 400; }
+
+  .runner { display: flex; justify-content: space-between; color: var(--muted); padding-bottom: 6mm; }
+  .footer { margin-top: auto; display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 3mm; color: var(--muted); }
+  .footer a { color: var(--accent); }
+
+  /* ---------- header (page 1) ---------- */
+  .hero { background: var(--dark); color: #ece9e2; border-radius: 10px; padding: 8mm 10mm 7mm; position: relative; overflow: hidden; margin-bottom: 5mm; }
+  .hero::after { /* lidar rings */
+    content: ""; position: absolute; right: -40mm; top: -30mm; width: 120mm; height: 120mm; border-radius: 50%;
+    background: repeating-radial-gradient(circle, rgba(91,200,255,0.0) 0 5.4mm, rgba(91,200,255,0.35) 5.4mm 5.7mm);
+    -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%); mask: radial-gradient(circle, #000 30%, transparent 70%);
+  }
+  .hero > * { position: relative; z-index: 1; }
+  .hero .eyebrow { color: var(--lime); text-transform: uppercase; letter-spacing: 0.14em; margin: 0 0 2.5mm; }
+  .hero h1 { font-size: 31pt; line-height: 0.95; letter-spacing: -0.04em; font-weight: 600; margin: 0 0 3.5mm; color: #fff; }
+  .hero p.lede { font-size: 10.5pt; margin: 0 0 4mm; max-width: 135mm; color: #cfccc5; line-height: 1.45; }
+  .hero p.lede .serif { color: var(--lime); font-size: 1.12em; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 2mm 6mm; color: #ece9e2; }
+  .contacts a, .contacts span { display: inline-flex; gap: 1.6mm; align-items: center; }
+  .contacts b { color: var(--lime); font-weight: 500; }
+
+  .intro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 8mm; margin-bottom: 4mm; }
+  h2.label { font-family: var(--mono); font-size: 7.2pt; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 2.5mm; }
+  .intro p { margin: 0 0 3mm; }
+  .intro strong, .proj strong { color: var(--ink); font-weight: 600; }
+  .exp-title { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 1.5mm; }
+  .exp-title h3 { margin: 0; font-size: 11pt; letter-spacing: -0.01em; color: var(--ink); }
+  ul.b { list-style: none; margin: 0; padding: 0; }
+  ul.b li { position: relative; padding-left: 4mm; margin-bottom: 1.1mm; }
+  ul.b li::before { content: ""; position: absolute; left: 0.3mm; top: 0.62em; width: 2.2mm; height: 1px; background: var(--accent); }
+
+  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; }
+  .skills div p { margin: 0; color: var(--text); }
+  .skills h4 { margin: 0 0 0.8mm; font-family: var(--mono); font-size: 6.8pt; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+  .edu { margin-top: 4mm; padding-top: 3mm; border-top: 1px solid var(--line); }
+  .edu p { margin: 0 0 1mm; }
+
+  /* ---------- projects ---------- */
+  .proj { border-top: 1px solid var(--line); padding-top: 4mm; margin-bottom: 3.5mm; }
+  .proj-head { display: flex; align-items: baseline; gap: 4mm; margin-bottom: 1mm; }
+  .proj-head .num { font-family: var(--mono); font-size: 7.2pt; color: var(--accent); }
+  .proj-head h2 { margin: 0; font-size: 17pt; letter-spacing: -0.03em; color: var(--ink); font-weight: 600; line-height: 1.1; }
+  .proj-head .stack { margin-left: auto; color: var(--muted); }
+  .tag { font-family: var(--serif); font-style: italic; font-size: 12pt; color: var(--accent); margin: 0 0 3mm; }
+  .proj p { margin: 0 0 2.4mm; }
+  .grid2 { display: grid; grid-template-columns: 1.1fr 1fr; gap: 6mm; align-items: start; }
+  .grid2.rev { grid-template-columns: 1fr 1.1fr; }
+  .thumbs { display: grid; gap: 2mm; margin-top: 2mm; }
+  .t3 { grid-template-columns: repeat(3, 1fr); }
+  .t4 { grid-template-columns: repeat(4, 1fr); }
+  .thumbs figure { margin: 0; }
+  .thumbs figcaption { font-family: var(--mono); font-size: 6.2pt; color: var(--muted); margin-top: 0.8mm; }
+  .stats { display: flex; gap: 7mm; padding: 2.5mm 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 2.5mm 0 3mm; }
+  .stats b { display: block; font-size: 15pt; letter-spacing: -0.03em; color: var(--ink); line-height: 1; }
+  .stats span { font-size: 7.4pt; color: var(--muted); }
+  .metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; margin: 2mm 0 3mm; }
+  .metric { background: var(--accent-bg); border-radius: 6px; padding: 2.4mm 3mm; }
+  .metric b { display: block; font-size: 14pt; letter-spacing: -0.03em; color: var(--accent); line-height: 1.05; }
+  .metric b small { font-size: 8pt; color: var(--muted); font-weight: 500; }
+  .metric span { font-size: 7.4pt; color: var(--text); }
+  .links { display: flex; gap: 5mm; flex-wrap: wrap; }
+  .links a { font-family: var(--mono); font-size: 7.2pt; color: var(--accent); border-bottom: 1px solid #c9dca7; padding-bottom: 0.3mm; }
+  .chips { display: flex; flex-wrap: wrap; gap: 1.5mm; align-items: center; margin: 1mm 0 3mm; }
+  .chips span { font-family: var(--mono); font-size: 6.8pt; border: 1px solid var(--line); border-radius: 4px; padding: 0.7mm 2mm; color: var(--ink); background: #fafafa; }
+  .chips i { font-style: normal; color: var(--accent); font-size: 7pt; }
+  .video-note { position: relative; }
+  .video-note .play { position: absolute; left: 3mm; bottom: 3mm; background: rgba(10,11,13,0.78); color: #fff; font-family: var(--mono); font-size: 6.6pt; padding: 1mm 2.2mm; border-radius: 4px; }
+  .video-note .play b { color: var(--lime); font-weight: 500; }
+  .vlink { display: block; }
+  .vlink p, .vlink figcaption { color: var(--accent) !important; }
+  .vlink p span { color: var(--accent); }
+  .chart { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 2mm; }
+  .chart img { object-fit: contain; border-radius: 0; }
+
+  /* ---------- more ---------- */
+  .more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .more a.card { border: 1px solid var(--line); border-radius: 7px; padding: 3mm; display: block; }
+  .more h4 { margin: 0 0 1mm; font-size: 9.6pt; color: var(--ink); }
+  .more p { margin: 0; font-size: 8pt; color: var(--text); }
+  .more .meta { display: flex; justify-content: space-between; color: var(--muted); margin-bottom: 1.2mm; }
+  .academic { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-top: 3.5mm; font-size: 8pt; }
+  .academic b { display: block; color: var(--ink); }
+
+  .cta { margin-top: 3mm; background: var(--dark); color: #ece9e2; border-radius: 10px; padding: 6mm 9mm; display: flex; justify-content: space-between; align-items: center; gap: 8mm; }
+  .cta h3 { margin: 0; font-size: 17pt; letter-spacing: -0.03em; line-height: 1.05; font-weight: 600; color: #fff; }
+  .cta h3 .serif { color: var(--lime); }
+  .cta .right { text-align: right; line-height: 1.8; }
+  .cta .right a { display: block; }
+  .cta .right a b { color: var(--lime); font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- =============== PAGE 1 =============== -->
+<section class="page">
+  <div class="hero">
+    <p class="eyebrow mono">Perception · Robotics · ML Engineering</p>
+    <h1>Pruthvi Radadiya</h1>
+    <p class="lede">I turn messy real-world sensor data into something a model can <span class="serif">actually trust</span> — camera, LiDAR, radar and IMU pipelines, synthetic worlds, and robots that work together.</p>
+    <div class="contacts mono">
+      <a href="https://pruthvi-radadiya.github.io"><b>↗</b> pruthvi-radadiya.github.io</a>
+      <a href="mailto:pruthviradadiya97@gmail.com"><b>@</b> pruthviradadiya97@gmail.com</a>
+      <a href="https://www.linkedin.com/in/pruthvi-radadiya"><b>in</b> linkedin.com/in/pruthvi-radadiya</a>
+      <a href="https://github.com/Pruthvi-Radadiya"><b>gh</b> github.com/Pruthvi-Radadiya</a>
+      <span><b>◎</b> Pforzheim, Germany</span>
+    </div>
+  </div>
+
+  <div class="intro">
+    <div>
+      <h2 class="label">Profile</h2>
+      <p>Software &amp; ML engineer with a production background in <strong>autonomous-driving perception</strong> — sensor fusion, point clouds and calibration at <strong>understand.ai</strong>. Now building across the full autonomy loop — multi-robot systems, synthetic data, 3D reconstruction.</p>
+      <div class="exp-title"><h3>understand.ai</h3><span class="mono muted">Industry · Germany</span></div>
+      <ul class="b">
+        <li>Built and maintained <strong>multi-sensor perception pipelines</strong> (camera, LiDAR, radar, GNSS/IMU) for autonomous-driving datasets in production.</li>
+        <li>Developed <strong>calibration tooling</strong>: 3D–2D / 3D–3D alignment, homography, distortion correction, temporal sync.</li>
+        <li>Implemented <strong>automated data validators</strong> for annotations, sensor orientation, timestamps and geometric consistency.</li>
+        <li>Processed <strong>point clouds</strong>: filtering, ground-plane estimation, intensity visualization, ML-ready export.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="label">Toolkit</h2>
+      <div class="skills">
+        <div><h4>Languages</h4><p>Python, C++, C#, SQL, Bash</p></div>
+        <div><h4>Perception &amp; ML</h4><p>PyTorch, TensorFlow, OpenCV, point clouds, calibration, sensor fusion</p></div>
+        <div><h4>Robotics</h4><p>ROS 2, Nav2, SLAM Toolbox, PX4, Gazebo, MCAP</p></div>
+        <div><h4>3D &amp; Simulation</h4><p>Unity / HDRP, Unity Perception, Cesium, Blender, COLMAP, 3DGS</p></div>
+        <div style="grid-column: span 2"><h4>Data &amp; Infra</h4><p>Docker, Kubernetes, GitLab CI/CD, Airflow, Spark, PostgreSQL, MongoDB</p></div>
+      </div>
+      <div class="edu">
+        <h2 class="label">Education</h2>
+        <p><strong>M.Sc. Mechatronics</strong> — Universität Siegen<br /><span class="muted">Thesis: vehicle-state prediction with LSTMs on real driving data</span></p>
+        <p><strong>B.E. Mechanical Engineering</strong> — India</p>
+      </div>
+    </div>
+  </div>
+
+  <article class="proj">
+    <div class="proj-head"><span class="num">01</span><h2>Swarm Search</h2><span class="stack mono">ROS 2 Humble · PX4 · Nav2 · Gazebo · OpenCV</span></div>
+    <p class="tag">Heterogeneous air–ground search &amp; rescue swarm</p>
+    <div class="grid2">
+      <div>
+        <a href="https://pruthvi-radadiya.github.io/#p-swarm" class="vlink">
+          <div class="video-note">
+            <img src="../assets/img/swarm-lineup.webp" alt="PX4 scout drone and three ground rovers" style="aspect-ratio:16/9" />
+          </div>
+          <p class="mono" style="margin:1.5mm 0 0"><span>▶</span> watch the mission video ↗</p>
+        </a>
+      </div>
+      <div>
+        <p>One autonomous PX4 drone and three ground rovers map an unknown house, find coloured targets and confirm each with the rover of the matching role.</p>
+        <ul class="b">
+          <li>Offboard FSM over Micro XRCE-DDS, ENU↔NED conversion, software geofence</li>
+          <li>Pixel ray → attitude quaternion → floor-plane intersection, with tilt, edge and two-hit gates</li>
+          <li>3× SLAM + Nav2, merged map, frontier split; coordinator preempts exploration to dispatch the right rover</li>
+        </ul>
+        <div class="stats">
+          <div><b>4</b><span>robots</span></div>
+          <div><b>3×</b><span>SLAM + Nav2</span></div>
+          <div><b>10</b><span>waypoint aerial tour</span></div>
+        </div>
+        <div class="links">
+          <a href="https://github.com/Pruthvi-Radadiya/swarm-search">GitHub repository ↗</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <div class="footer mono"><span>Pruthvi Radadiya · Portfolio</span><a href="https://pruthvi-radadiya.github.io">pruthvi-radadiya.github.io</a><span>1 / 3</span></div>
+</section>
+
+<!-- =============== PAGE 2 =============== -->
+<section class="page">
+  <div class="runner mono"><span>Pruthvi Radadiya</span><span>Selected work</span></div>
+
+  <article class="proj" style="border-top:0; padding-top:0">
+    <div class="proj-head"><span class="num">02</span><h2>Geospatial Synthetic Data</h2><span class="stack mono">Unity 6 · HDRP · Cesium · C# · OSM</span></div>
+    <p class="tag">Real-world map data → simulation-ready scenes → ground truth</p>
+    <div class="video-note">
+      <img src="../assets/img/geo-scene-crop.webp" style="aspect-ratio: 21/5.8" alt="" />
+      <span class="play">Photogrammetric 3D Tiles of Karlsruhe streamed in Unity</span>
+    </div>
+    <div class="thumbs t4">
+      <a href="https://pruthvi-radadiya.github.io/#p-geo" class="vlink"><figure><img src="../assets/img/geo-drive-poster.webp" style="aspect-ratio:16/9" alt="" /><figcaption>▶ ego-vehicle drive video ↗</figcaption></figure></a>
+      <figure><img src="../assets/img/geo-bbox.webp" style="aspect-ratio:16/9" alt="" /><figcaption>3D boxes → image</figcaption></figure>
+      <figure><img src="../assets/img/geo-seg.webp" style="aspect-ratio:16/9" alt="" /><figcaption>semantic segmentation</figcaption></figure>
+      <figure><img src="../assets/img/geo-depth.webp" style="aspect-ratio:16/9" alt="" /><figcaption>depth (EXR, metres)</figcaption></figure>
+    </div>
+    <div class="grid2" style="margin-top:3.5mm">
+      <div>
+        <p>Two pipelines that turn geospatial data into drivable 3D worlds with an ego-vehicle sensor rig. A <strong>Cesium branch</strong> streams photorealistic 3D Tiles and fuses OSM roads onto the terrain via height raycasting; a <strong>procedural branch</strong> builds Paris from elevation grids, Street View and Overpass data at runtime.</p>
+      </div>
+      <div>
+        <ul class="b">
+          <li>Tile streaming every 50 m — fetch → transform → rebuild, decoupled with C# events</li>
+          <li>WGS-84 anchoring, Haversine conversion, ellipsoid raycasts</li>
+          <li>Per-frame RGB, EXR depth, segmentation, 3D boxes and camera pose via Unity Perception</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/Pruthvi-Radadiya/Geospatial-Synthetic-Data-Generation">GitHub repository ↗</a>
+          <a href="https://lnkd.in/p/e5AFgquu">full demo ↗</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="proj-head"><span class="num">03</span><h2>exo-pipeline-lite</h2><span class="stack mono">Python · MCAP · Airflow · Spark · Parquet</span></div>
+    <p class="tag">Multi-sensor data engineering for robot learning</p>
+    <div class="grid2 rev">
+      <div class="chart"><img src="../assets/img/exo-sync.webp" style="aspect-ratio: 1/0.82" alt="" /></div>
+      <div>
+        <p>A local pipeline that turns raw, faulty recordings from a simulated cable-driven exoskeleton into a clean, anonymized, versioned dataset: sync &amp; calibrate, quality checks, lift segmentation, consent-gated pseudonymization and a reproducible export — orchestrated by Airflow.</p>
+        <div class="metrics">
+          <div class="metric"><b>0.53<small> ms</small></b><span>worst clock error after sync (from 10–45 ms)</span></div>
+          <div class="metric"><b>308<small>/308</small></b><span>lifts segmented, 0 false alarms</span></div>
+          <div class="metric"><b>92<small>/93</small></b><span>injected spikes caught; 81/81 dropouts</span></div>
+          <div class="metric"><b>58</b><span>tests passing in CI</span></div>
+        </div>
+        <p class="muted" style="font-size:8pt">Documented honestly, including what broke — e.g. a first spike detector flagged 2,918 spikes in a recording with 3.</p>
+        <div class="links"><a href="https://github.com/Pruthvi-Radadiya/exo-pipeline-lite">github.com/Pruthvi-Radadiya/exo-pipeline-lite ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <div class="footer mono"><span>Pruthvi Radadiya · Portfolio</span><a href="https://pruthvi-radadiya.github.io">pruthvi-radadiya.github.io</a><span>2 / 3</span></div>
+</section>
+
+<!-- =============== PAGE 3 =============== -->
+<section class="page">
+  <div class="runner mono"><span>Pruthvi Radadiya</span><span>Selected work</span></div>
+
+  <article class="proj" style="border-top:0; padding-top:0">
+    <div class="proj-head"><span class="num">04</span><h2>Gaussian Splatting → Mesh</h2><span class="stack mono">COLMAP · nerfstudio · 3DGS · SuGaR · Blender</span></div>
+    <p class="tag">From handheld video to simulation-ready triangles</p>
+    <div class="grid2">
+      <div>
+        <a href="https://pruthvi-radadiya.github.io/#p-gs" class="vlink"><div class="video-note">
+          <img src="../assets/img/gs-flythrough-poster.webp" style="aspect-ratio:16/9" alt="" />
+          <span class="play"><b>▶</b> watch the flythrough video ↗</span>
+        </div></a>
+        <div class="thumbs" style="grid-template-columns:1fr 1fr">
+          <figure><img src="../assets/img/gs-car-crop.webp" style="aspect-ratio:16/8.5" alt="" /><figcaption>SuGaR mesh · textured</figcaption></figure>
+          <figure><img src="../assets/img/gs-mesh-crop.webp" style="aspect-ratio:16/8.5" alt="" /><figcaption>topology</figcaption></figure>
+        </div>
+      </div>
+      <div>
+        <p>Gaussian Splatting end to end on my own captures, on a 6 GB laptop GPU under WSL2. Pipeline one renders novel-view flythroughs with splatfacto; pipeline two retrains vanilla Inria 3DGS and runs SuGaR to extract a textured mesh — because Unity and physics want triangles, not blobs.</p>
+        <div class="chips"><span>phone video</span><i>→</i><span>COLMAP</span><i>→</i><span>splat</span><i>→</i><span>SuGaR</span><i>→</i><span>mesh</span></div>
+        <ul class="b">
+          <li>One-command script: video → frames → COLMAP → splat → render</li>
+          <li>Debugged checkpoint-format and camera-model mismatches between toolchains</li>
+        </ul>
+        <div class="links"><a href="https://github.com/Pruthvi-Radadiya/gaussian-splatting-pipeline">github.com/Pruthvi-Radadiya/gaussian-splatting-pipeline ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <div class="proj-head"><span class="num">05</span><h2>Warehouse Pick Cell</h2><span class="stack mono">ROS 2 · rclpy · HTTP · Docker</span></div>
+    <div class="grid2">
+      <div>
+        <p class="tag" style="margin-bottom:2mm">The software around the robot</p>
+        <p>A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals — barcode scanner, door interlock, e-stop, stack light — run as ROS 2 nodes. A browser HMI shows picks, safety state and history; ships as one Docker setup.</p>
+      </div>
+      <div>
+        <div class="chips" style="margin-top:2mm"><span>WMS :8081</span><i>⇄ /pick · /confirmPick</i><span>Robot :8080</span><i>⇄ rclpy</i><span>Scanner · Door · E-stop</span></div>
+        <ul class="b">
+          <li>Asynchronous pick handling — WMS never blocks on the robot cycle</li>
+          <li>Safety interlocks checked over ROS before every confirmation</li>
+        </ul>
+        <div class="links"><a href="https://github.com/Pruthvi-Radadiya/warehouse-pick-cell">github.com/Pruthvi-Radadiya/warehouse-pick-cell ↗</a></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj">
+    <h2 class="label">More projects</h2>
+    <div class="more">
+      <a class="card" href="https://github.com/Pruthvi-Radadiya/REMOVE-WATERMARKS-FROM-IMAGES-WITH-GANS">
+        <div class="meta mono"><span>Python · PyTorch</span><span style="color:var(--accent)">★ 9</span></div>
+        <h4>Watermark Removal with GANs</h4>
+        <p>Pix2Pix (U-Net + PatchGAN) removing visible watermarks of random position, size and opacity — no mask needed.</p>
+      </a>
+      <a class="card" href="https://github.com/Pruthvi-Radadiya/odoo-lru-maintenance">
+        <div class="meta mono"><span>Odoo 17 · PostgreSQL</span></div>
+        <h4>LRU Maintenance Tracking</h4>
+        <p>Aircraft component life follows parts between helicopters; next-due forecasting and protected regulatory records.</p>
+      </a>
+      <a class="card" href="https://github.com/Pruthvi-Radadiya/Deep-Fake-Detection">
+        <div class="meta mono"><span>Python · CNN</span></div>
+        <h4>Deep-Fake Detection</h4>
+        <p>CNN separating real images from SNGAN fakes across bicubic, bilinear and pixel-shuffle upsampling.</p>
+      </a>
+    </div>
+    <div class="academic">
+      <div><b>Master thesis</b>LSTM sequence modelling of preceding-vehicle state and ego acceleration from real driving recordings.</div>
+      <div><b>Steering angle prediction</b>CNN regression from simulator images to a control signal (Keras).</div>
+      <div><b>Traffic sign classification</b>TensorFlow CNN with augmentation and overfitting control (GTSRB-style).</div>
+    </div>
+  </article>
+
+  <div class="cta">
+    <h3>See it moving —<br /><span class="serif">videos &amp; live demos online.</span></h3>
+    <div class="right mono">
+      <a href="https://pruthvi-radadiya.github.io"><b>↗</b> pruthvi-radadiya.github.io</a>
+      <a href="mailto:pruthviradadiya97@gmail.com"><b>@</b> pruthviradadiya97@gmail.com</a>
+      <a href="https://www.linkedin.com/in/pruthvi-radadiya"><b>in</b> linkedin.com/in/pruthvi-radadiya</a>
+    </div>
+  </div>
+
+  <div class="footer mono" style="margin-top:auto"><span>Pruthvi Radadiya · Portfolio</span><a href="https://pruthvi-radadiya.github.io">pruthvi-radadiya.github.io</a><span>3 / 3</span></div>
+</section>
+
+</body>
+</html>
