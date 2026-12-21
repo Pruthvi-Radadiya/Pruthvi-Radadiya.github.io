@@ -294,6 +294,8 @@ a { color: inherit; text-decoration: none; }
 .tl-item__side h3 { font-size: 1.7rem; letter-spacing: -0.03em; margin: 8px 0 4px; font-weight: 600; }
 .tl-role { font-family: var(--serif); font-style: italic; font-size: 1.4rem; color: var(--accent); margin: 0 0 18px; line-height: 1.3; }
 .tl-item__body .bullets li { font-size: 1rem; }
+.tl-item__body > p:not(.tl-role) { color: #c9c6bf; margin: 0 0 14px; }
+.tl-item__body > p.muted { color: var(--muted); }
 .tl-item__body .bullets strong { color: var(--text); font-weight: 600; }
 
 /* Toolkit */

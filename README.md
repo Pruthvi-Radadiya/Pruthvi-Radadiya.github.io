@@ -1,12 +1,12 @@
-# Pruthvi Radadiya — Portfolio
+# Pruthvi Radadiya: Portfolio
 
 A static, dependency-free portfolio site (HTML + CSS + vanilla JS).
 
-- `index.html` — all content
-- `styles.css` — design system & layout
-- `main.js` — the live LiDAR point-cloud hero (ray-cast against a procedural street scene), the
+- `index.html`: all content
+- `styles.css`: design system & layout
+- `main.js`: the live LiDAR point-cloud hero (ray-cast against a procedural street scene), the
   sensor-modality switcher, the pick-cell HMI demo, and scroll reveals
-- `assets/img/` — project images (WebP), taken from the GitHub repos
+- `assets/img/`: project images (WebP), taken from the GitHub repos
 
 ## Run locally
 

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pruthvi Radadiya — Perception & Robotics Engineer</title>
-  <meta name="description" content="Pruthvi Radadiya — perception, robotics and ML engineer. Multi-sensor pipelines, calibration, synthetic data, ROS 2 multi-robot systems." />
-  <meta property="og:title" content="Pruthvi Radadiya — Perception & Robotics Engineer" />
+  <title>Pruthvi Radadiya | Perception & Robotics Engineer</title>
+  <meta name="description" content="Pruthvi Radadiya, perception, robotics and ML engineer. Multi-sensor pipelines, calibration, synthetic data, ROS 2 multi-robot systems." />
+  <meta property="og:title" content="Pruthvi Radadiya | Perception & Robotics Engineer" />
   <meta property="og:description" content="I turn messy real-world sensor data into something a model can actually trust." />
   <meta property="og:image" content="assets/img/swarm-lineup.webp" />
   <meta name="theme-color" content="#0a0b0d" />
@@ -53,7 +53,7 @@
       </h1>
       <p class="hero__lede reveal">
         I turn messy real-world sensor data into something a model can
-        <em class="serif">actually trust</em> — camera, LiDAR, radar and IMU pipelines,
+        <em class="serif">actually trust</em>: camera, LiDAR, radar and IMU pipelines,
         synthetic worlds, and robots that work together.
       </p>
       <div class="hero__actions reveal">
@@ -83,20 +83,20 @@
         <div class="about__text reveal">
           <p class="big">
             Software &amp; ML engineer with a production background in
-            <strong>autonomous driving perception</strong> — sensor fusion, point clouds and calibration
+            <strong>autonomous driving perception</strong>: sensor fusion, point clouds and calibration
             at <strong>understand.ai</strong>.
           </p>
           <p>
             These days I'm building across the full autonomy loop: multi-robot search &amp; rescue in ROS 2,
             synthetic perception data from real geospatial scenes, 3D reconstruction with Gaussian Splatting,
-            and data pipelines for robot learning. Mechanical engineer by training, M.Sc. Mechatronics — comfortable
+            and data pipelines for robot learning. Mechanical engineer by training, M.Sc. Mechatronics, comfortable
             on both sides of the hardware/software line.
           </p>
         </div>
 
         <ul class="facts reveal">
           <li><span class="mono muted">Now</span><span>Open to Robotics / Perception / ML roles</span></li>
-          <li><span class="mono muted">Previously</span><span>understand.ai — multi-sensor perception pipelines</span></li>
+          <li><span class="mono muted">Previously</span><span>understand.ai, multi-sensor perception pipelines</span></li>
           <li><span class="mono muted">Education</span><span>M.Sc. Mechatronics, Universität Siegen</span></li>
           <li><span class="mono muted">Based</span><span>Pforzheim, Germany</span></li>
           <li><span class="mono muted">On the side</span><span>A Tron-inspired game in Unity &amp; Blender</span></li>
@@ -111,7 +111,7 @@
       <div class="section__head">
         <span class="section__num mono">02</span>
         <h2 class="section__title">Selected work</h2>
-        <p class="section__sub">Independent projects, each built end to end and documented honestly — including what broke.</p>
+        <p class="section__sub">Independent projects, each built end to end and documented honestly, including what broke.</p>
       </div>
 
       <!-- Project 1: Swarm Search -->
@@ -190,7 +190,7 @@
             Street View and Overpass data at runtime.
           </p>
           <ul class="bullets">
-            <li>Tile streaming every 50 m — fetch → transform → rebuild, decoupled with C# events</li>
+            <li>Tile streaming every 50 m: fetch → transform → rebuild, decoupled with C# events</li>
             <li>WGS-84 anchoring, Haversine conversion, ellipsoid raycasts</li>
             <li>Per-frame RGB, EXR depth, segmentation, 3D boxes and camera pose via Unity Perception</li>
           </ul>
@@ -217,7 +217,7 @@
           <p>
             A local pipeline that turns raw, faulty recordings from a simulated cable-driven exoskeleton into a
             clean, anonymized, versioned dataset: sync &amp; calibrate, quality checks, lift segmentation,
-            consent-gated pseudonymization, and a reproducible export — orchestrated by Airflow.
+            consent-gated pseudonymization, and a reproducible export, orchestrated by Airflow.
           </p>
           <div class="metrics">
             <div class="metric"><b>0.53<small>ms</small></b><span>worst clock error after sync <em>(from 10–45 ms)</em></span></div>
@@ -254,7 +254,7 @@
           <p>
             Gaussian Splatting end to end on my own captures, on a 6 GB laptop GPU under WSL2. Pipeline one renders
             novel-view flythroughs with splatfacto; pipeline two retrains vanilla Inria 3DGS and runs SuGaR to pull
-            the Gaussians onto a surface and extract a textured mesh — because Unity and physics want triangles, not blobs.
+            the Gaussians onto a surface and extract a textured mesh, because Unity and physics want triangles, not blobs.
           </p>
           <ul class="bullets">
             <li>One-command script: video → frames → COLMAP → splat → render</li>
@@ -301,12 +301,12 @@
           <h3 class="project__title">Warehouse Pick Cell</h3>
           <p class="project__tag serif">The software around the robot</p>
           <p>
-            A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals —
-            barcode scanner, door interlock, emergency stop, stack light — run as ROS 2 nodes. A browser HMI gives
+            A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals
+            (barcode scanner, door interlock, emergency stop, stack light) run as ROS 2 nodes. A browser HMI gives
             operators a live view of picks, safety state and history. Ships as a single Docker setup.
           </p>
           <ul class="bullets">
-            <li>Asynchronous pick handling — WMS never blocks on the robot cycle</li>
+            <li>Asynchronous pick handling: the WMS never blocks on the robot cycle</li>
             <li>Safety interlocks checked over ROS before every confirmation</li>
           </ul>
           <a class="link-arrow" href="https://github.com/Pruthvi-Radadiya/warehouse-pick-cell" target="_blank" rel="noopener">View repository <span>→</span></a>
@@ -327,7 +327,7 @@
           <div class="card__img"><img src="assets/img/wm-result.webp" alt="Pix2Pix GAN architecture for watermark removal" loading="lazy" /></div>
           <div class="card__meta mono"><span>Python · PyTorch</span><span class="star">★ 9</span></div>
           <h4>Watermark Removal with GANs</h4>
-          <p>Pix2Pix (U-Net + PatchGAN) that removes visible watermarks of random position, size and opacity — no mask needed.</p>
+          <p>Pix2Pix (U-Net + PatchGAN) that removes visible watermarks of random position, size and opacity, no mask needed.</p>
         </a>
         <a class="card reveal" href="https://github.com/Pruthvi-Radadiya/odoo-lru-maintenance" target="_blank" rel="noopener">
           <div class="card__img card__img--light"><img src="assets/img/odoo-form.webp" alt="Odoo component form for an aircraft engine" loading="lazy" /></div>
@@ -344,9 +344,9 @@
       </div>
 
       <div class="academic reveal">
-        <p class="mono muted">Also — academic &amp; ML work</p>
+        <p class="mono muted">Also: academic &amp; ML work</p>
         <ul>
-          <li><b>Master thesis</b>LSTM sequence modelling of preceding-vehicle state and ego acceleration from real driving recordings.</li>
+          <li><b>Master thesis, IAV GmbH</b>Two-stage LSTM for adaptive cruise control: forecasts when the followed target will be lost, then generates a virtual trajectory to bridge the gap. Training data built myself.</li>
           <li><b>Steering angle prediction</b>CNN regression from simulator images to a control signal (Keras).</li>
           <li><b>Traffic sign classification</b>TensorFlow CNN with augmentation and overfitting control on GTSRB-style data.</li>
         </ul>
@@ -370,9 +370,9 @@
             <p class="muted">Autonomous-driving data · Germany</p>
           </div>
           <div class="tl-item__body">
-            <p class="tl-role">Perception &amp; sensor data — production AD datasets</p>
+            <p class="tl-role">Perception &amp; sensor data for production AD datasets</p>
             <ul class="bullets">
-              <li>Built and maintained <strong>multi-sensor perception pipelines</strong> — camera, LiDAR, radar, GNSS/IMU — for autonomous-driving datasets in production.</li>
+              <li>Built and maintained <strong>multi-sensor perception pipelines</strong> (camera, LiDAR, radar, GNSS/IMU) for autonomous-driving datasets in production.</li>
               <li>Developed <strong>calibration tooling</strong>: 3D–2D and 3D–3D alignment, homography, distortion correction and temporal synchronization.</li>
               <li>Implemented <strong>automated data validators</strong> for annotations, sensor orientation, timestamps and geometric consistency.</li>
               <li>Processed <strong>point clouds</strong>: filtering, ground-plane estimation, intensity visualization and ML-ready export.</li>
@@ -387,8 +387,9 @@
             <p class="muted">M.Sc. Mechatronics</p>
           </div>
           <div class="tl-item__body">
-            <p class="tl-role">Thesis: vehicle state prediction with LSTMs</p>
-            <p class="muted">Before that: B.E. Mechanical Engineering, India — the reason I'm comfortable on both sides of the hardware/software line.</p>
+            <p class="tl-role">Thesis at IAV GmbH: predicting a target's path when it disappears</p>
+            <p>When the vehicle followed under adaptive cruise control is lost, what should the car do? I built a two-stage LSTM model: the first stage forecasts the target loss, the second generates a virtual trajectory to bridge the gap. I built the training data myself (spline interpolation, Gaussian bump and drift-velocity modelling, feature engineering), trained on GPUs and validated the recursive method on Kubeflow.</p>
+            <p class="muted">Before that: B.Tech Mechanical Engineering, Uka Tarsadia University. The reason I'm comfortable on both sides of the hardware/software line.</p>
           </div>
         </div>
       </div>
@@ -430,7 +431,7 @@
   <!-- CONTACT -->
   <section class="section contact" id="contact">
     <div class="container">
-      <p class="mono muted reveal">06 — Contact</p>
+      <p class="mono muted reveal">06 · Contact</p>
       <h2 class="contact__title reveal">Let's build something<br />that <em class="serif">sees clearly.</em></h2>
       <div class="contact__links reveal">
         <a class="contact__mail" href="mailto:pruthviradadiya97@gmail.com">pruthviradadiya97@gmail.com <span>↗</span></a>

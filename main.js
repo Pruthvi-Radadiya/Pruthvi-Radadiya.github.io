@@ -1,5 +1,5 @@
 /* =========================================================
-   Pruthvi Radadiya — portfolio
+   Pruthvi Radadiya, portfolio
    Hero: a simulated spinning LiDAR, ray-cast against a small
    procedural street scene and rendered as a live point cloud.
    ========================================================= */

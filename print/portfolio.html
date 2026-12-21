@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>Pruthvi Radadiya — Portfolio</title>
+<title>Pruthvi Radadiya | Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=block" rel="stylesheet" />
 <style>
   @page { size: A4; margin: 0; }
@@ -122,7 +122,7 @@
   <div class="hero">
     <p class="eyebrow mono">Perception · Robotics · ML Engineering</p>
     <h1>Pruthvi Radadiya</h1>
-    <p class="lede">I turn messy real-world sensor data into something a model can <span class="serif">actually trust</span> — camera, LiDAR, radar and IMU pipelines, synthetic worlds, and robots that work together.</p>
+    <p class="lede">I turn messy real-world sensor data into something a model can <span class="serif">actually trust</span>: camera, LiDAR, radar and IMU pipelines, synthetic worlds, and robots that work together.</p>
     <div class="contacts mono">
       <a href="https://pruthvi-radadiya.github.io"><b>↗</b> pruthvi-radadiya.github.io</a>
       <a href="mailto:pruthviradadiya97@gmail.com"><b>@</b> pruthviradadiya97@gmail.com</a>
@@ -135,7 +135,7 @@
   <div class="intro">
     <div>
       <h2 class="label">Profile</h2>
-      <p>Software &amp; ML engineer with a production background in <strong>autonomous-driving perception</strong> — sensor fusion, point clouds and calibration at <strong>understand.ai</strong>. Now building across the full autonomy loop — multi-robot systems, synthetic data, 3D reconstruction.</p>
+      <p>Software &amp; ML engineer with a production background in <strong>autonomous-driving perception</strong>: sensor fusion, point clouds and calibration at <strong>understand.ai</strong>. Now building across the full autonomy loop: multi-robot systems, synthetic data, 3D reconstruction.</p>
       <div class="exp-title"><h3>understand.ai</h3><span class="mono muted">Industry · Germany</span></div>
       <ul class="b">
         <li>Built and maintained <strong>multi-sensor perception pipelines</strong> (camera, LiDAR, radar, GNSS/IMU) for autonomous-driving datasets in production.</li>
@@ -155,8 +155,8 @@
       </div>
       <div class="edu">
         <h2 class="label">Education</h2>
-        <p><strong>M.Sc. Mechatronics</strong> — Universität Siegen<br /><span class="muted">Thesis: vehicle-state prediction with LSTMs on real driving data</span></p>
-        <p><strong>B.E. Mechanical Engineering</strong> — India</p>
+        <p><strong>M.Sc. Mechatronics</strong>, Universität Siegen<br /><span class="muted">Thesis at IAV GmbH: LSTM target-loss forecasting and virtual trajectory generation for adaptive cruise control</span></p>
+        <p><strong>B.Tech Mechanical Engineering</strong>, Uka Tarsadia University</p>
       </div>
     </div>
   </div>
@@ -218,7 +218,7 @@
       </div>
       <div>
         <ul class="b">
-          <li>Tile streaming every 50 m — fetch → transform → rebuild, decoupled with C# events</li>
+          <li>Tile streaming every 50 m: fetch → transform → rebuild, decoupled with C# events</li>
           <li>WGS-84 anchoring, Haversine conversion, ellipsoid raycasts</li>
           <li>Per-frame RGB, EXR depth, segmentation, 3D boxes and camera pose via Unity Perception</li>
         </ul>
@@ -236,14 +236,14 @@
     <div class="grid2 rev">
       <div class="chart"><img src="../assets/img/exo-sync.webp" style="aspect-ratio: 1/0.82" alt="" /></div>
       <div>
-        <p>A local pipeline that turns raw, faulty recordings from a simulated cable-driven exoskeleton into a clean, anonymized, versioned dataset: sync &amp; calibrate, quality checks, lift segmentation, consent-gated pseudonymization and a reproducible export — orchestrated by Airflow.</p>
+        <p>A local pipeline that turns raw, faulty recordings from a simulated cable-driven exoskeleton into a clean, anonymized, versioned dataset: sync &amp; calibrate, quality checks, lift segmentation, consent-gated pseudonymization and a reproducible export, orchestrated by Airflow.</p>
         <div class="metrics">
           <div class="metric"><b>0.53<small> ms</small></b><span>worst clock error after sync (from 10–45 ms)</span></div>
           <div class="metric"><b>308<small>/308</small></b><span>lifts segmented, 0 false alarms</span></div>
           <div class="metric"><b>92<small>/93</small></b><span>injected spikes caught; 81/81 dropouts</span></div>
           <div class="metric"><b>58</b><span>tests passing in CI</span></div>
         </div>
-        <p class="muted" style="font-size:8pt">Documented honestly, including what broke — e.g. a first spike detector flagged 2,918 spikes in a recording with 3.</p>
+        <p class="muted" style="font-size:8pt">Documented honestly, including what broke: a first spike detector flagged 2,918 spikes in a recording with 3.</p>
         <div class="links"><a href="https://github.com/Pruthvi-Radadiya/exo-pipeline-lite">github.com/Pruthvi-Radadiya/exo-pipeline-lite ↗</a></div>
       </div>
     </div>
@@ -271,7 +271,7 @@
         </div>
       </div>
       <div>
-        <p>Gaussian Splatting end to end on my own captures, on a 6 GB laptop GPU under WSL2. Pipeline one renders novel-view flythroughs with splatfacto; pipeline two retrains vanilla Inria 3DGS and runs SuGaR to extract a textured mesh — because Unity and physics want triangles, not blobs.</p>
+        <p>Gaussian Splatting end to end on my own captures, on a 6 GB laptop GPU under WSL2. Pipeline one renders novel-view flythroughs with splatfacto; pipeline two retrains vanilla Inria 3DGS and runs SuGaR to extract a textured mesh, because Unity and physics want triangles, not blobs.</p>
         <div class="chips"><span>phone video</span><i>→</i><span>COLMAP</span><i>→</i><span>splat</span><i>→</i><span>SuGaR</span><i>→</i><span>mesh</span></div>
         <ul class="b">
           <li>One-command script: video → frames → COLMAP → splat → render</li>
@@ -287,12 +287,12 @@
     <div class="grid2">
       <div>
         <p class="tag" style="margin-bottom:2mm">The software around the robot</p>
-        <p>A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals — barcode scanner, door interlock, e-stop, stack light — run as ROS 2 nodes. A browser HMI shows picks, safety state and history; ships as one Docker setup.</p>
+        <p>A warehouse management system talks to a robotic pick cell over HTTP while simulated peripherals (barcode scanner, door interlock, e-stop, stack light) run as ROS 2 nodes. A browser HMI shows picks, safety state and history; ships as one Docker setup.</p>
       </div>
       <div>
         <div class="chips" style="margin-top:2mm"><span>WMS :8081</span><i>⇄ /pick · /confirmPick</i><span>Robot :8080</span><i>⇄ rclpy</i><span>Scanner · Door · E-stop</span></div>
         <ul class="b">
-          <li>Asynchronous pick handling — WMS never blocks on the robot cycle</li>
+          <li>Asynchronous pick handling: the WMS never blocks on the robot cycle</li>
           <li>Safety interlocks checked over ROS before every confirmation</li>
         </ul>
         <div class="links"><a href="https://github.com/Pruthvi-Radadiya/warehouse-pick-cell">github.com/Pruthvi-Radadiya/warehouse-pick-cell ↗</a></div>
@@ -306,7 +306,7 @@
       <a class="card" href="https://github.com/Pruthvi-Radadiya/REMOVE-WATERMARKS-FROM-IMAGES-WITH-GANS">
         <div class="meta mono"><span>Python · PyTorch</span><span style="color:var(--accent)">★ 9</span></div>
         <h4>Watermark Removal with GANs</h4>
-        <p>Pix2Pix (U-Net + PatchGAN) removing visible watermarks of random position, size and opacity — no mask needed.</p>
+        <p>Pix2Pix (U-Net + PatchGAN) removing visible watermarks of random position, size and opacity, no mask needed.</p>
       </a>
       <a class="card" href="https://github.com/Pruthvi-Radadiya/odoo-lru-maintenance">
         <div class="meta mono"><span>Odoo 17 · PostgreSQL</span></div>
@@ -320,14 +320,14 @@
       </a>
     </div>
     <div class="academic">
-      <div><b>Master thesis</b>LSTM sequence modelling of preceding-vehicle state and ego acceleration from real driving recordings.</div>
+      <div><b>Master thesis, IAV GmbH</b>Target-loss forecasting and virtual trajectory generation with LSTMs, on training data I built myself.</div>
       <div><b>Steering angle prediction</b>CNN regression from simulator images to a control signal (Keras).</div>
       <div><b>Traffic sign classification</b>TensorFlow CNN with augmentation and overfitting control (GTSRB-style).</div>
     </div>
   </article>
 
   <div class="cta">
-    <h3>See it moving —<br /><span class="serif">videos &amp; live demos online.</span></h3>
+    <h3>See it moving:<br /><span class="serif">videos &amp; live demos online.</span></h3>
     <div class="right mono">
       <a href="https://pruthvi-radadiya.github.io"><b>↗</b> pruthvi-radadiya.github.io</a>
       <a href="mailto:pruthviradadiya97@gmail.com"><b>@</b> pruthviradadiya97@gmail.com</a>
